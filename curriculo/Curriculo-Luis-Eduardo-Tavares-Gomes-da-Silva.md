@@ -27,12 +27,12 @@ Profissional de tecnologia com 4 anos de experiência na Segsat Rastreamento Vei
 
 ## Projetos em Destaque
 
-### LogAnalise — TCC (Usabilidade e Desempenho em IHC) | Python, Flask, Pandas
-- Aplicação web para análise de logs e chamados de suporte, com consolidação de dados, geração de relatórios (HTML/Markdown/CSV/JSON) e comparação antes/depois entre versões de sistema.
-- Projeto base do TCC: “Avaliação e melhoria da usabilidade de sistemas corporativos”.
-- Condução de pesquisa aplicada (Data-Driven UX e IHC) unificando dois sistemas legados (SIA 1 e SIA 2) e integrando módulo nativo de CRM em plataforma única.
+### TCC — Avaliação e melhoria da usabilidade de sistemas corporativos (UFRPE) | Data-Driven UX, IHC, Python
+- Trabalho de Conclusão de Curso em Licenciatura em Computação (UFRPE) — **Nota 10,0**.
+- Pesquisa aplicada de Data-Driven UX e IHC para unificar dois sistemas corporativos legados (SIA 1 e SIA 2) e integrar um módulo nativo de CRM em plataforma única.
 - Triangulação entre inspeção heurística (Nielsen), pesquisas com usuários e análise de **990.533 logs** de uso e **7.997 chamados** de suporte.
-- Resultados: **redução de 40%** na média de chamados por usuário ativo, **76,9%** de ganho percebido de velocidade e nota **9,0/10** em aderência operacional. **Nota do TCC: 10,0**.
+- Resultados: **redução de 40%** na média de chamados por usuário ativo, **76,9%** de ganho percebido de velocidade e nota **9,0/10** em aderência operacional.
+- Para viabilizar a análise dos dados em escala, desenvolvi o **LogAnalise** (Python/Flask/Pandas), ferramenta web para consolidar logs/chamados e gerar relatórios comparativos (antes/depois).
 
 ### FisioAgenda — App de gestão para fisioterapia | React, TypeScript, Vite, Capacitor
 - Aplicativo mobile-first para organização da rotina de fisioterapeuta (agenda/atendimentos), com interface responsiva.
